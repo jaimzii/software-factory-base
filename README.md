@@ -1,6 +1,6 @@
 # software-factory (base)
 
-> **What this is:** A declarative agent factory template: roles, workers, stages, scorers and governance gates · **Created:** 2026-12-28 · **Status:** private portfolio extract
+> **What this is:** A declarative agent factory template: roles, workers, stages, scorers and governance gates · **Created:** 2026-12-28 · **Status:** portfolio extract
 
 This is a copy prepared for a portfolio. It is disconnected from live systems and ships with blank or placeholder config.
 
